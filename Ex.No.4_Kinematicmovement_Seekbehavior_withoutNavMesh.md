@@ -1,6 +1,5 @@
-# Ex.No: 4  Implementation of Kinematic movement -seek and Flee behavior in Unity
-### DATE: 8/8/2026                                                                        
-### REGISTER NUMBER : 212224050030
+# Ex.No: 4  Implementation of Kinematic movement -seek and Flee behavior in Unity                                                                     
+### REGISTER NUMBER : 212223043004
 ### AIM: 
 To write a program to simulate the process of seek and Flee behavior in Unity without NavigationMeshAgent. 
 ### Algorithm:
