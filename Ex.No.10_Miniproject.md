@@ -1,6 +1,5 @@
-# Ex.No: 10  Implementation of 2D/3D game 
-### DATE: 09.09.2026                                                                           
-### REGISTER NUMBER : 212225040030
+# Ex.No: 10  Implementation of 2D/3D game                                                                          
+### REGISTER NUMBER : 212223043004
 ### AIM: 
 To develop a game 2D Flappy Bird–style game in Unity 
 ### Algorithm:
