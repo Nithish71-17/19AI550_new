@@ -1,6 +1,5 @@
-# Ex.No: 7  Implementation of Simple Pathfinding with Obstacles
-### DATE: 08/08/2026                                                                  
-### REGISTER NUMBER : 212224050030
+# Ex.No: 7  Implementation of Simple Pathfinding with Obstacles                                                              
+### REGISTER NUMBER : 212223043004
 ### AIM: 
 To write a program to pathfinding using AI navigation 
 ### Algorithm:
