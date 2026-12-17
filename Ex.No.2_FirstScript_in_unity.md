@@ -1,6 +1,5 @@
-# Ex.No: 2  Welcome Script in Unity
-### DATE: 08.08.2026                                                           
-### REGISTER NUMBER : 212225040030
+# Ex.No: 2  Welcome Script in Unity                                                          
+### REGISTER NUMBER : 212223043004
 ### AIM:
  To learn the basic scripting in Unity and print welcome message in Console window. 
 ### Procedure:
