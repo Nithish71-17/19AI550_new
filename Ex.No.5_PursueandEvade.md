@@ -1,6 +1,5 @@
-# Ex.No: 5  Implementation of Steering behaviour-Pursue and Evade in Unity
-### DATE: 08.08.20206                                                                           
-### REGISTER NUMBER : 212225040030
+# Ex.No: 5  Implementation of Steering behaviour-Pursue and Evade in Unity                                                                          
+### REGISTER NUMBER : 212223043004
 ### AIM: 
 To write a program to simulate the process of Pursue and Evade behavior in Unity using NavigationMeshAgent. 
 ### Algorithm:
